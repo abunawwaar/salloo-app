@@ -1,0 +1,24 @@
+{
+  "name": "صَلُّوا — ބަލަދު ނަމާދު ވޯކްޝޮޕް",
+  "short_name": "صَلُّوا",
+  "description": "ހާޒިރީ، ނަމާދުގެ 16 ޒިކުރު ޓްރެކަރ އަދި ޕްރޮގްރެސް ޗާޓްސް",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#0f766e",
+  "theme_color": "#0f766e",
+  "orientation": "portrait-primary",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
